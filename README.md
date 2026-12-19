@@ -45,9 +45,9 @@ Coming soon...
 
 ### 🤝 Connect With Me
 
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
-- 🌐 Portfolio: YOUR_PORTFOLIO_URL
-- 📧 Email: YOUR_EMAIL
+- 💼 LinkedIn: www.linkedin.com/in/jitendra-barik-939715306
+- 🌐 Portfolio: 
+- 📧 Email: jitendrabarik774@gmail.com
 
 ---
 
